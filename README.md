@@ -24,7 +24,7 @@ React 18, JavaScript (JSX), Vite, Fetch API, CSS, Node.js (`node --test`), Git e
 ## Como instalar
 Pré-requisitos: Node.js 18 ou superior e npm.
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone (https://github.com/vitor22pro/coding-potter-books.git)
 cd coding-potter-books
 npm install
 ```
@@ -49,11 +49,11 @@ src/
 <!-- PREENCHER com os nomes reais. Mínimo: 1 Scrum Master, 2 Desenvolvedores, 2 Testadores. -->
 | Integrante | Papel | Contribuições |
 |------------|-------|---------------|
-| _[nome]_ | Scrum Master | _[o que fez]_ |
-| _[nome]_ | Desenvolvedor | _[o que fez]_ |
-| _[nome]_ | Desenvolvedor | _[o que fez]_ |
-| _[nome]_ | Testador | _[o que fez]_ |
-| _[nome]_ | Testador | _[o que fez]_ |
+| Vitor Alves| Scrum Master | coordenação e documentação |
+| Lucas Jaques | Desenvolvedor |desenvolveu boa parte do projeto|
+| João Pedro | Desenvolvedor | desenvolveu parte do projeto|
+| Rodrigo Santana | Testador | teste |
+| Anderson Matias | Testador | teste |
 
 Tarefas registradas em: _[link para Issues/quadro do GitHub]_.
 
@@ -69,16 +69,16 @@ Tarefas registradas em: _[link para Issues/quadro do GitHub]_.
 
 | Teste | Cenário / Resultado esperado | Resultado | Observações |
 |-------|------------------------------|-----------|-------------|
-| T01 | Abrir a aplicação: botão "Buscar Livros" exibido | _pendente_ | |
-| T02 | Clicar no botão: API consultada e lista exibida | _pendente_ | |
-| T03 | Item da lista mostra título e ano, sem capa/sinopse | _pendente_ | |
-| T04 | Selecionar livro: card aparece | _pendente_ | |
-| T05 | Card com título, ano, descrição, capa e páginas | _pendente_ | |
-| T06 | Fechar card: lista permanece acessível | _pendente_ | |
-| T07 | Durante a consulta: indicador de carregamento | _pendente_ | |
-| T08 | Falha de API: erro claro e nova tentativa | _pendente_ | |
-| T09 | Clicar de novo no botão: nova busca sem quebrar | _pendente_ | |
-| T10 | Tela estreita (celular): conteúdo legível | _pendente_ | |
+| T01 | Abrir a aplicação: botão "Buscar Livros" exibido | pronto| |
+| T02 | Clicar no botão: API consultada e lista exibida |pronto | |
+| T03 | Item da lista mostra título e ano, sem capa/sinopse | pronto | |
+| T04 | Selecionar livro: card aparece |pronto | |
+| T05 | Card com título, ano, descrição, capa e páginas | pronto| |
+| T06 | Fechar card: lista permanece acessível |pronto| |
+| T07 | Durante a consulta: indicador de carregamento | pronto | |
+| T08 | Falha de API: erro claro e nova tentativa | pronto| |
+| T09 | Clicar de novo no botão: nova busca sem quebrar | pronto | |
+| T10 | Tela estreita (celular): conteúdo legível | pronto | |
 
 Como simular falha (T08): no navegador, DevTools → aba Network → "Offline", clique em Buscar Livros; depois volte para "Online" e clique em Tentar novamente.
 
