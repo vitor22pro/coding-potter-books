@@ -1,0 +1,48 @@
+:root {
+  --fundo: #14201c;
+  --painel: #1d2d27;
+  --texto: #efeadb;
+  --suave: #b9c2b4;
+  --latao: #d2a24c;
+  --erro: #f4a39a;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--texto);
+  background: var(--fundo);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.app { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+h1 { font-size: clamp(1.6rem, 5vw, 2.4rem); margin: 0; }
+h2 { margin: 0 0 4px; font-size: 1.5rem; }
+.btn {
+  font: inherit; padding: 10px 22px; cursor: pointer;
+  background: var(--latao); color: #1a1405; border: 0; font-weight: 700;
+}
+.btn:disabled { opacity: .6; cursor: progress; }
+.btn:focus-visible, .book-item:focus-visible, .book-card__close:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.msg { color: var(--suave); }
+.msg--error { color: var(--erro); border: 1px solid var(--erro); padding: 12px 16px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+@media (min-width: 760px) { .layout { grid-template-columns: 1fr 1.2fr; align-items: start; } }
+.book-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.book-item {
+  width: 100%; display: flex; justify-content: space-between; gap: 12px; text-align: left;
+  font: inherit; color: var(--texto); background: var(--painel);
+  border: 1px solid transparent; padding: 12px 14px; cursor: pointer;
+}
+.book-item:hover, .book-item[aria-pressed='true'] { border-color: var(--latao); }
+.book-item__year { color: var(--latao); flex-shrink: 0; }
+.book-card {
+  position: relative; background: var(--painel); padding: 16px;
+  display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 520px) { .book-card { grid-template-columns: 150px 1fr; } }
+.book-card__cover { width: 100%; max-width: 220px; height: auto; justify-self: center; }
+.book-card__meta { color: var(--latao); margin: 0 0 12px; }
+.book-card__info p { line-height: 1.55; max-width: 62ch; }
+.book-card__close {
+  position: absolute; top: 8px; right: 8px; font: inherit; cursor: pointer;
+  background: transparent; color: var(--texto); border: 1px solid var(--suave); padding: 4px 12px;
+}
+.book-card__info { padding-top: 28px; }
